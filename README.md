@@ -81,7 +81,7 @@ Built and deployed AI-driven web services. Engineered backend with FastAPI, Post
 ### 📫 Let's Connect
 
 - 📧 **Email:** amiqavi2601@gmail.com
-- 💼 **LinkedIn:** [linkedin.com/in/amirhossein-ghavi](https://www.linkedin.com/in/amirhossein-ghavi/)
+- 💼 **LinkedIn:** [linkedin.com/in/amirhossein-ghavi](https://www.linkedin.com/in/amirhossein-ghavi-58532425b)
 - 🌐 **Live Products:** [hoghogh-ai.com](https://www.hoghogh-ai.com) · [clinixo.ir](https://clinixo.ir/) · [gamerahnama.ir](https://gamerahnama.ir)
 
 > *I build production AI — not demos. Available for full-time remote work with European teams.*
