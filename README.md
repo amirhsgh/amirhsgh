@@ -60,7 +60,7 @@ I'm an **AI Engineer and Full-Stack Python Developer** with **6+ years** of expe
 Designed and shipped an end-to-end protein-simulation platform for drug discovery, under the supervision of a neurology specialist (Dr. Bieraghi). Built protein-folding and binding-affinity agents.
 
 **AI Engineer — Hoghogh-AI** *(Aug 2024 – Mar 2026)*
-Founded and scaled `hoghogh-ai.com` to **7,500+ active users**. Built legal AI agents for Q&A, document generation, and contract weakness analysis.
+Founded and scaled `hoghogh-ai.com` to **9,000+ active users**. Built legal AI agents for Q&A, document generation, and contract weakness analysis.
 
 **Backend Developer / Data Scientist / AI Engineer — Datalatte (Germany)** *(Aug 2021 – Aug 2024)*
 Built and deployed AI-driven web services. Engineered backend with FastAPI, PostgreSQL, Redis, Celery. Orchestrated multi-agent systems with the OpenAI Agents SDK. Integrated Weaviate for semantic search. Worked with datasets from Amazon, Netflix, Spotify, and X (Twitter).
