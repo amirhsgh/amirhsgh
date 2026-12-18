@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Python Developer · AI / LLM Engineer</h3>
 
 <p align="center">
-  <a href="mailto:amiqavi2601@gmail.com"><img src="https://img.shields.io/badge/Email-amiqavi2601%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="mailto:am.qa.2601@gmail.com"><img src="https://img.shields.io/badge/Email-amiqavi2601%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/amirhossein-ghavi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles%20(EU)-success?style=flat-square">
 </p>
