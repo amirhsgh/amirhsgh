@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Python Developer · AI / LLM Engineer</h3>
 
 <p align="center">
-  <a href="mailto:am.qa.2601@gmail.com"><img src="https://img.shields.io/badge/Email-amiqavi2601%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="mailto:am.qa.2601@gmail.com"><img src="https://img.shields.io/badge/Email-am.qa.2601%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/amirhossein-ghavi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles%20(EU)-success?style=flat-square">
 </p>
@@ -80,7 +80,7 @@ Built and deployed AI-driven web services. Engineered backend with FastAPI, Post
 
 ### 📫 Let's Connect
 
-- 📧 **Email:** amiqavi2601@gmail.com
+- 📧 **Email:** am.qa.2601@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/amirhossein-ghavi](https://www.linkedin.com/in/amirhossein-ghavi-58532425b)
 - 🌐 **Live Products:** [hoghogh-ai.com](https://www.hoghogh-ai.com) · [clinixo.ir](https://clinixo.ir/) · [gamerahnama.ir](https://gamerahnama.ir)
 
